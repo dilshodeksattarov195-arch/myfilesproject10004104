@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "shippingeonnect",
+        "uuid": 34625448,
+        "checksum": "kps97"
+    },
+    "settings": {
+        "retries": 2,
+        "enabled": true,
+        "mode": "staging"
+    }
+}
